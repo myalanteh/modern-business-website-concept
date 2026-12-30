@@ -1,48 +1,40 @@
 # Modern Business Website Concept
 
-A professional website concept designed for businesses looking to establish a strong online presence with a modern, responsive, and conversion-focused design.
+> Modern Business Website Concept — sample project by Alan Teh (MyAlanteh)
 
-## Features
+## Overview
 
-### Public Website
+Modern Business Website Concept — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical HTML, CSS, JavaScript work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-* Modern homepage design
-* About Us page
-* Services / Products pages
-* Contact page
-* Mobile responsive layout
-* SEO-friendly structure
-* Fast loading design
-* Accessibility-focused development
+## What is inside
 
-### Integrations
+| File / folder | Purpose |
+| --- | --- |
+| `LICENSE` | Licence |
+| `index.html` | Main page / entry point |
 
-* Contact Forms
-* Newsletter Sign-up
-* Social Media Integration
-* Google Maps
-* Analytics Ready
+## Tech stack
 
-### Business Benefits
+`HTML`, `CSS`, `JavaScript`
 
-* Professional online presence
-* Improved lead generation
-* Better mobile user experience
-* SEO-ready foundation
-* Easy content management
+## Getting started
 
-## Recommended Technology
+Open `index.html` in a browser — no build step required.
 
-* WordPress + Elementor
-* WooCommerce (if eCommerce is needed)
-* SEO Optimization
-* Security Hardening
-* Performance Optimization
+## Notes
 
-## Deliverables
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
 
-* Fully responsive website
-* Source files
-* Documentation
-* Content management training
-* Deployment assistance
+## About the developer
+
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
+
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
+
+## Licence
+
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
